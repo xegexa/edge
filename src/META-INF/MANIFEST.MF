@@ -1,0 +1,25 @@
+Manifest-Version: 1.0
+Main-Class: Edge
+MIDlet-Name: Edge
+MIDlet-Version: 3.9.0
+MIDlet-Vendor: Connect2Media
+MIDlet-1: Edge, /icon.png, CGame
+MicroEdition-Profile: MIDP-2.0
+MicroEdition-Configuration: CLDC-1.0
+MIDlet-Icon: /icon.png
+MIDlet-Data-Size: 2048
+C2M-LangList: en-GB, fr-FR, de-DE, es-ES, it-IT
+C2M-URL-en-GB: http://www.connect2media.com
+C2M-URL-fr-FR: http://www.connect2media.com
+C2M-URL-de-DE: http://www.connect2media.com
+C2M-URL-it-IT: http://www.connect2media.com
+C2M-URL-es-ES: http://www.connect2media.com
+C2M-BuySetup: off
+Created-By: Metaflow
+MIDlet-Touch-Support: True 
+UseNativeTextButtons: false 
+ReverseSoftkeys: true 
+UseNativeCommands: false 
+LGE-MIDlet-TargetLCD-Height: 400 
+LGE-MIDlet-TargetLCD-Width: 240
+MIDlet-Delete-Confirm: More Free Mobile Games:                 http://spydergames.blogspot.com

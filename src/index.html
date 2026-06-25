@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Edge</title>
+    <script src="https://cjrtnc.leaningtech.com/4.2/loader.js"></script>
+    <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        min-height: 100%;
+        background: #1a1a1e;
+      }
+      body {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        min-height: 100dvh;
+        /* Do not clip or rescale the AWT surface; let it match javac/Swing pixel size. */
+        overflow: auto;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Tip: after one run, execute cjGetRuntimeResources() in the devtools console and pass the result as cheerpjInit({ preloadResources: ... }) for faster cold starts (CheerpJ docs). -->
+    <script>
+      (async function () {
+        await cheerpjInit({
+          status: "none",
+          version: 17,
+          enableInputMethods: false,
+          javaProperties: ["midp.web=true"],
+        });
+        /* Canvas 176×220 @ 4× scale + title bar chrome. */
+        cheerpjCreateDisplay(704, 920);
+        await cheerpjRunJar("/app/edge.jar");
+      })();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,8 @@
+Manifest-Version: 1.0
+Main-Class: edge.Edge
+MicroEdition-Configuration: CLDC-1.0
+MIDlet-Name: Edge
+MIDlet-Vendor: Port
+MIDlet-1: Edge, , CGame
+MIDlet-Version: 3.9.0
+MicroEdition-Profile: MIDP-2.0
